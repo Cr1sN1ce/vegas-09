@@ -2,6 +2,8 @@
 
 A fictional casino built as an interactive frontend portfolio project. Three games share a chip balance and a player record across four static pages. The design draws on late-2000s Las Vegas, with burgundy dice tables, green felt and a single-zero roulette wheel.
 
+[Play Vegas ’09](https://vegas-09.pages.dev/)
+
 ![The casino lobby](screenshots/index.jpg)
 
 ## Play locally
